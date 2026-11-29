@@ -39,7 +39,7 @@ navigation:
       name: contact page
     - title: CV
       outbound: true
-      link: /content/ali_alkhatib_cv.pdf
+      link: /content/texfiles/ali_alkhatib_cv.pdf
       name: Curriculum Vitae (PDF)
 
 
