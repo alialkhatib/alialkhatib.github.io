@@ -1,5 +1,5 @@
 ---
-layout: shorty
+layout: longy
 title: "Bio"
 ---
 

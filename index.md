@@ -10,17 +10,20 @@ layout: default
 
 <div class="col" markdown="1">
 
-I write and work, very generally, around issues of power and technology. You can see some of my work on the [research][] page, or see what I'm thinking about more currently on my [blog][].
+I'm currently a [Harrington graduate fellow][harrington] at [the iSchool at the University of Texas at Austin][ischool], advised by [David Gray Widder][dw].
 
-I'm a [Harrington graduate fellow][harrington] at [the iSchool at the University of Texas at Austin][ischool], advised by [David Gray Widder][dw].
+I work and write on issues of power and technology. You can see some of my work on the [research][] page, or see what I'm thinking about more currently on my [blog][].
+If you're looking for a short bio or something, you can find that [here][bio].
 
-<!-- I was interim Director for the Center for Applied Data Ethics at the University of San Francisco. Before that, I spent some time at Stanford studying Computer Science. -->
+[bio]: /bio
+  "Bio page"
+
 
 I earned a BA in Anthropology & a BS in Informatics,
 specializing in Human-Computer Interaction,
-both from **The University of California, Irvine** in 2014.<br>
-After that, I spent some time at **Stanford University** studying Computer Science in the HCI group,
-where I worked with Michael Bernstein.<br>
+both from **The University of California, Irvine** in 2014.
+After that, I was a PhD student at **Stanford University** studying Computer Science in the HCI group,
+which I ultimately left.
 Later, I was interim Director for the Center for Applied Data Ethics at
 **The University of San Francisco**.
 

@@ -4,24 +4,24 @@
 % (c) 2015 Ali Alkhatib <hi@al2.in> https://ali-alkhatib.com
 %This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 2.5 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/2.5/ or send a letter to Creative Commons, 543 Howard Street, 5th Floor, San Francisco, California, 94105, USA.
 
-\documentclass[letterpaper,10pt]{article}
+\documentclass[10pt]{article}
 \newlength{\outerbordwidth}
 \pagestyle{empty}
+% \usepackage{showframe}
 \raggedbottom
 \raggedright
 \usepackage[svgnames]{xcolor}
-% \usepackage{showframe}
-\usepackage{framed,tocloft,etoolbox,enumitem,longtable,makecell,bibentry}
+\usepackage{framed,tocloft,etoolbox,enumitem,longtable,makecell,bibentry,csquotes}
 \usepackage{titlesec}
-\renewcommand{\familydefault}{\sfdefault}
-\usepackage[lining]{sourcesanspro}
+% \renewcommand{\familydefault}{\sfdefault}
+\usepackage{sourceserif}
 \usepackage[normalem]{ulem} %for \uline
 \usepackage{array, lipsum,needspace,changepage}
 \usepackage[style=verbose,backend=bibtex]{biblatex}
 \bibliography{references}
 \usepackage{hyperref}
 \hypersetup{colorlinks,urlcolor=blue}
-\usepackage[margin=3cm]{geometry}
+\usepackage[margin=1in]{geometry}
 
 \titleformat{\section}{\Large\bfseries}{{\thesection}}{0pt}{\Large\bfseries}[]
 \titleformat{\subsection}{\large}{{\thesubsection}}{0pt}{\large}
@@ -32,20 +32,17 @@
 \titlespacing*{\subsubsection}{0em}{.5em}{0em}
 
 \newcommand{\talkCite}[1]{
-  \citeyear{#1} & \citetitle{#1} --- \textit{\citefield{#1}{series}}. \\ & \citefield{#1}{venue}
+  \citeyear{#1} & \citetitle{#1} --- \emph{\citefield{#1}{series}}. \citefield{#1}{venue}
 }
 \ExecuteBibliographyOptions{
     maxnames = 100
 }
 
-
-
-
 \newcommand{\workLocation}[2]{
-  \subsection*{\textbf{#1}\hfill{\normalsize#2}}
+  \subsection*{\strong{#1}\hfill{\normalsize#2}}
 }
 \newcommand{\organizationTime}[2]{
-  \subsubsection*{\textit{#1}\hfill#2}
+  \subsubsection*{\emph{#1}\hfill#2}
 }
 \newcommand{\duration}[2]{
   #1 --- #2
@@ -89,40 +86,39 @@
 
 
 \newcolumntype{L}{>{ \raggedleft}p{0.1\textwidth}}
-\newcolumntype{R}{p{0.9\textwidth}}
+\newcolumntype{R}[1]{>{\raggedleft\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
 \newcommand\VRule{~\color{lightgray}\vrule width 0.5pt~}
  
  \newcommand{\CVcite}[1]{\begin{NoHyper}\bibentry{#1}\end{NoHyper}}
- \newcommand{\HM}{\textbf{\small Honorable\\Mention}}
- \newcommand{\BP}{\textbf{\small Best\\Paper}}
+ \newcommand{\HM}{\strong{\small Honorable\\Mention}}
+ \newcommand{\BP}{\strong{\small Best\\Paper}}
 
 
-\setlength{\evensidemargin}{-0.25in}
-\setlength{\headheight}{0in}
-\setlength{\headsep}{0in}
-\setlength{\oddsidemargin}{-0.25in}
-\setlength{\paperheight}{11in}
-\setlength{\paperwidth}{8.5in}
-\setlength{\tabcolsep}{0in}
-\setlength{\textheight}{9.5in}
-\setlength{\textwidth}{7in}
-\setlength{\topmargin}{-0.3in}
-\setlength{\topskip}{0in}
-\setlength{\voffset}{0.1in}
+% \setlength{\evensidemargin}{-0.25in}
+% \setlength{\headheight}{0in}
+% \setlength{\headsep}{0in}
+% \setlength{\oddsidemargin}{-0.25in}
+% \setlength{\paperheight}{11in}
+% \setlength{\paperwidth}{8.5in}
+% \setlength{\tabcolsep}{0in}
+% \setlength{\textheight}{9.5in}
+% \setlength{\textwidth}{7in}
+% \setlength{\topmargin}{-0.3in}
+% \setlength{\topskip}{0in}
+% \setlength{\voffset}{0.1in}
 
 
 \begin{document}
 
 \boldname{Alkhatib}{Ali}{}
 
-\textbf{{\Huge Ali Alkhatib} \hfill Contact Information}
+\strong{{\Huge Ali Alkhatib} \hfill Contact Information}
 
 % suitable current title here
 \hfill
 \href{mailto:hi@al2.in}{\texttt{hi@al2.in}}
 
-\textit{Last updated
-\href{https://github.com/alialkhatib/alialkhatib.github.io/blob/master/content/CV.tex}{\today}}
+\emph{Last updated \today}
 \hfill
 \url{https://ali-alkhatib.com}
 
@@ -131,215 +127,157 @@
   \section*{Education}
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-    \begin{longtable}{L!{ \VRule\ } R}
-                      & \textbf{\large Stanford University} \hfill \textit{Stanford, CA}\\[5pt]
-Sep 2014 to Dec 2019  & \makecell[tl]{\textit{Ph.D. Computer Science} (on leave)\\
-                        (Advisor: Michael Bernstein)}\\[20pt]
+    \begin{longtable}[l]{p{0.75in}!{ \VRule\ } p{3.75in} R{1.45in}}
 
-                      & \textbf{\large University of California, Irvine} \hfill \textit{Irvine, CA}\\[5pt]
-Aug 2012 to Jun 2014 & \makecell[tl]{\textit{B.A. Anthropology}\\
-                       Honors thesis: \citetitle{QuantifiedSelf}\\
-                       (Advisor: Tom Boellstorff)}\\[30pt]
-                      & \makecell[tl]{\textit{B.S. Informatics}\\
-                      Specialization: Human--Computer Interaction}\\[20pt]
-                      & \textit{Phi Beta Kappa}
+                           & \strong{\large University of Texas at Austin} & \emph{Austin, TX}\\[5pt]
+Aug 2026 to \emph{current} & \makecell[tl]{\emph{Ph.D. Information Studies}\\
+                            (Advisor: David Gray Widder)}\\[3em]
+
+
+                      & \strong{\large Stanford University} & \emph{Stanford, CA}\\[5pt]
+Sep 2014 to Dec 2019  & \makecell[tl]{\emph{Ph.D. Computer Science} (on leave)\\
+                        (Advisor: Michael Bernstein)}\\[3em]
+
+                      & \strong{\large University of California, Irvine} & \emph{Irvine, CA}\\[5pt]
+Aug 2012 to Jun 2014 & \makecell[tl]{\emph{B.A. Anthropology}\\
+                       (Advisor: Tom Boellstorff)}\\[15pt]
+                      & \makecell[tl]{\emph{B.S. Informatics}\\
+                      Specialization: Human-Computer Interaction}\\
+                      & \emph{Phi Beta Kappa}
 \end{longtable}
 
 
 
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  \section*{Affiliations}
+  \section*{Other Experience}
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-    \begin{longtable}{L!{ \VRule\ } R}
+    \begin{longtable}[l]{p{0.75in}!{ \VRule\ } p{3.75in} R{1.45in}}
 
+                                     & {\strong{\large LOGIC(s)}}
+                                       &
+                                       \emph{New York, NY}\\[5pt]
 
-                                     & {\textbf{\large LOGIC(s)}}
-                                       \hfill
-                                       \textit{New York, NY}\\[5pt]
-
-\mbox{Jan 2024} to \mbox{Sep 2024} & \makecell[tl]{\textit{\large LOGIC(s) Magazine}\\
-                                    \textsc{Data Editor}\\
+Jan 2024 to Sep 2024 & \makecell[tl]{\emph{\large LOGIC(s) Magazine}\\
+                                    {\scshape Data Editor}\\
 Providing technical expertise to the developmental editors\\
-% Assisting editors in thinking holistically about how data science is integrated into each issue of the magazine\\
 Designing data journalism and critical data reporting program}\\[45pt]
 
 
-                                     & {\textbf{\large University of San Francisco}}
-                                       \hfill
-                                       \textit{San Francisco, CA}\\[5pt]
+                                     & {\strong{\large University of San Francisco}}
+                                       &
+                                       \emph{San Francisco, CA}\\[5pt]
 
-\mbox{Jan 2020} to \mbox{Apr 2023} & \makecell[tl]{\textit{\large Center for Applied Data Ethics}\\
-                                    \textsc{Director}\\
+Jan 2020 to Apr 2023 & \makecell[tl]{\emph{\large Center for Applied Data Ethics}\\
+                                    {\scshape Director}\\
                                      Research \& advocacy in data ethics and algorithmic justice\\
                                      Managing independent data ethics research fellows}\\[45pt]
 
 
+                                     & {\strong{\large Microsoft Research}}
+                                       &
+                                       \emph{Redmond, WA}\\[5pt]
 
-
-
-
-                                     & {\textbf{\large Stanford University}}
-                                       \hfill
-                                       \textit{Stanford, CA}\\[5pt]
-
-\mbox{Aug 2014} to \mbox{Dec 2019} & \makecell[tl]{\textit{\large Stanford Computer Science}\\
-                                    \textsc{PhD Student}\\
-                                     Research \& advocacy in data ethics and algorithmic justice\\
-                                     Managing independent data ethics research fellows}\\[45pt]
-
-
-
-                                     & {\textbf{\large Microsoft Research}}
-                                       \hfill
-                                       \textit{Redmond, WA}\\[5pt]
-
-\mbox{Jun 2015} to \mbox{Sep 2015} & \makecell[tl]{\textit{\large FUSE Labs}\\
-                                    \textsc{Research Intern}\\
+Jun 2015 to Sep 2015 & \makecell[tl]{\emph{\large FUSE Labs}\\
+                                    {\scshape Research Intern}\\
                                      Conducted study of piecework (or gig) workers\\
-                                     Designed front--end for worker--centric labor market platform}\\[45pt]
+                                     Designed front-end for worker-centric labor market platform}\\[45pt]
 
 
-                                     & {\textbf{\large University of California, Irvine}}
-                                       \hfill
-                                       \textit{Irvine, CA}\\[5pt]
+                                     & {\strong{\large University of California, Irvine}}
+                                       &
+                                       \emph{Irvine, CA}\\[5pt]
 
- \mbox{Apr 2014} to \mbox{Jun 2014} & \makecell[tl]{\textit{\large Evoke Laboratory \& Studio}\\
-                                    \textsc{Researcher}\\
+ Apr 2014 to Jun 2014 & \makecell[tl]{\emph{\large Evoke Laboratory \& Studio}\\
+                                    {\scshape Researcher}\\
                                      Ethnographic research of values in design\\
-                                     Assembled guide for data co--ownership}\\[45pt]
+                                     Assembled guide for data co-ownership}\\[45pt]
 
- \mbox{Jan 2013} to \mbox{Jun 2013} & \makecell[tl]{\textit{\large Multidisciplinary Design Program} \\
-                                    \textsc{Researcher}\\
+ Jan 2013 to Jun 2013 & \makecell[tl]{\emph{\large Multidisciplinary Design Program} \\
+                                    {\scshape Researcher}\\
                                      Studied use of space on campus grounds\\
                                      Brainstormed changes to sociofugal spaces to promote sociopetality}\\[45pt]
 
 \end{longtable}
 
 
-\vspace{2em}
-
 \section*{Publications}
-
-\begin{longtable}{L!{ \VRule\ } R}
-
+\begin{longtable}[l]{p{0.75in}!{ \VRule\ } p{5.35in}}
     \citeyear{AlkhatibUtopia2021}                & \fullcite{AlkhatibUtopia2021}\\
-    \citeyear{10.1145/3404205}\\                 & \fullcite{10.1145/3404205}\\
-    \citeyear{streetLevelAlgorithms}\\     \BP   & \fullcite{streetLevelAlgorithms}\\
+    \citeyear{10.1145/3404205}                   & \fullcite{10.1145/3404205}\\
+    \citeyear{streetLevelAlgorithms}             & \fullcite{streetLevelAlgorithms}\\
     \citeyear{DBLP:journals/corr/abs-1807-08189} & \fullcite{DBLP:journals/corr/abs-1807-08189}\\
-    \citeyear{pieceworkCrowdworkGigwork}\\ \HM   & \fullcite{pieceworkCrowdworkGigwork}\\
-    \citeyear{dynamo}\\                    \HM   & \fullcite{dynamo}\\
+    \citeyear{pieceworkCrowdworkGigwork}         & \fullcite{pieceworkCrowdworkGigwork}\\
+    \citeyear{dynamo}                            & \fullcite{dynamo}\\
     \citeyear{QuantifiedSelf}                    & \fullcite{QuantifiedSelf}\\
     \citeyear{ValuesInDesign}                    & \fullcite{ValuesInDesign}
 \end{longtable}
 
-
-\vspace{2em}
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   \section*{Presentations}
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-  \begin{longtable}{L!{ \VRule\ } R}
-    
-  2022 & ``Race \+ Data Science Lecture Series'' -- \textit{Columbia University Data Science Institute}. New York, NY, USA. \\ & \url{https://www.youtube.com/watch?v=B1v2KIdL5Rs} \\[5pt]
+\begin{longtable}[l]{p{0.75in}!{ \VRule\ } p{5.35in}}
+2024 & \enquote{\enquote{AI Is Not Inevitable} Workshop} --- University of Michigan \\
+2022 & \enquote{Race \+ Data Science Lecture Series} --- \emph{Columbia University Data Science Institute}. New York, NY, USA. \url{https://www.youtube.com/watch?v=B1v2KIdL5Rs} \\
+\talkCite{AlkhatibUtopia2021}\\
+2019 & \enquote{Street-Level Algorithms and Seeing the Forest for the Trees in AI} --- \emph{University of San Francisco, Center for Applied Data and Ethics Seminar}. San Francisco, CA, USA. \\ & \url{https://www.youtube.com/watch?v=nT09UhcrLQ0} \\
+\talkCite{streetLevelAlgorithms}\\
+\talkCite{pieceworkCrowdworkGigwork}\\
+2015 & \enquote{Designing Worker-Centric Labor Markets} --- \emph{Platform Cooperativism}. New York, NY\\
+\talkCite{QuantifiedSelf}
+\end{longtable}
 
-    \talkCite{AlkhatibUtopia2021}\\[5pt]
-
-    2019 & ``Street-Level Algorithms and Seeing the Forest for the Trees in AI'' --- \textit{University of San Francisco, Center for Applied Data and Ethics Seminar}. San Francisco, CA, USA. \\ & \url{https://www.youtube.com/watch?v=nT09UhcrLQ0} \\[5pt]
-    
-    \talkCite{streetLevelAlgorithms}\\[5pt]
-    
-    \talkCite{pieceworkCrowdworkGigwork}\\[5pt]
-    
-    2015 & ``Designing Worker--Centric Labor Markets'' --- \textit{Platform Cooperativism}. New York, NY\\[5pt]
-
-    \talkCite{QuantifiedSelf}
-  \end{longtable}
-
-
-\vspace{2em}
 
 \section*{Press, Interviews, Miscellaneous}
 
-  \begin{longtable}{L!{ \VRule\ } R}
-
-
+\begin{longtable}[l]{p{0.75in}!{ \VRule\ } p{5.35in}}
 
 2025 &
-
-\href{https://shows.acast.com/the-data-fix/episodes/defining-with-ali-alkhabid}{Defining, with Ali Alkhatib} (The Data Fix with Dr. M\'{e}l Hogan) \\[5pt]
-
+\enquote{\href{https://shows.acast.com/the-data-fix/episodes/defining-with-ali-alkhabid}{Defining, with Ali Alkhatib}} \hfill \emph{The Data Fix with Dr. M\'{e}l Hogan} \\
 
 2024 &
+\enquote{\href{https://techwontsave.us/episode/256_maybe_we_should_destroy_ai_w_ali_alkhatib}{Maybe We Should Destroy AI}} \hfill \emph{Tech Won't Save Us with Paris Marx} \\
+~ & \enquote{\href{https://techwontsave.us/episode/245_data_vampires_sacrificing_for_ai_episode_3}{Sacrificing for AI}} \hfill \emph{Data Vampires with Paris Marx} \\
+~ & \enquote{\href{https://www.michigandaily.com/news/campus-life/students-and-staff-question-umich-ai-investments/}{Students and staff question UMich AI investments}} \hfill \emph{The Michigan Daily} \\
+~ & \enquote{\href{https://analyticsindiamag.com/is-ai-disconnected-from-reality/}{Is AI Disconnected from Reality?}} \hfill \emph{Analytics India} \\
 
-\href{https://techwontsave.us/episode/256_maybe_we_should_destroy_ai_w_ali_alkhatib}{Maybe We Should Destroy AI} (Tech Won't Save Us with Paris Marx) \\[5pt]
+2023 &
+\enquote{\href{https://www.businessinsider.com/ai-100-top-12-people-policy-ethics-and-research-2023-11\#ali-alkhatib-1}{The top 12 people in artificial-intelligence policy, ethics, and research}} \hfill \emph{Business Insider} \\
+~ & \enquote{\href{https://www.businessinsider.com/openai-ethics-researchers-unreasonable-claims-2023-ai-100-10}{OpenAI's \enquote{unreasonable claims} exhaust AI-ethics researchers}} \hfill \emph{Business Insider} \\
+~ & \enquote{\href{https://www.wired.com/story/chatgpt-plugins-openai/}{Now That ChatGPT Is Plugged In, Things Could Get Weird}} \hfill \emph{WIRED} \\
 
+2022 & \enquote{\href{https://www.wired.com/story/twitter-ethical-ai-team/}{Elon Musk Has Fired Twitter's \enquote{Ethical AI} Team}} \hfill \emph{WIRED} \\
+~ & \enquote{\href{https://www.analyticsinsight.net/musk-wanted-transparency-in-twitter-yet-fired-the-team-behind-it/}{Musk wanted transparency in Twitter, yet fired the team behind it}}     \hfill \emph{Analytics Insight}             \\
+~ & \enquote{\href{https://futurism.com/elon-musk-twitter-ethical-ai}{After Saying He Wanted an Open Algorithm, Elon Musk Just Fired the Twitter Team Responsible for Doing Just That}} \hfill \emph{Futurism} \\
 
-~ & \href{https://techwontsave.us/episode/245_data_vampires_sacrificing_for_ai_episode_3}{Sacrificing for AI} {(Data Vampires with Paris Marx)} \\[5pt]
-
-
-~ & \href{https://www.michigandaily.com/news/campus-life/students-and-staff-question-umich-ai-investments/}{Students and staff question UMich AI investments} (The Michigan Daily) \\[5pt]
-
-~ & \href{https://analyticsindiamag.com/is-ai-disconnected-from-reality/}{Is AI Disconnected from Reality?} (Analytics India) \\[5pt]
-
-
-
-
-
-2023 & \href{https://www.businessinsider.com/ai-100-top-12-people-policy-ethics-and-research-2023-11#ali-alkhatib-1}{The top 12 people in artificial-intelligence policy, ethics, and research} (Business Insider) \\[5pt]
-
-
-~ & \href{https://www.businessinsider.com/openai-ethics-researchers-unreasonable-claims-2023-ai-100-10}{OpenAI's 'unreasonable claims' exhaust AI-ethics researchers} (Business Insider) \\[5pt]
-
-
-
-
-~ & \href{https://www.wired.com/story/chatgpt-plugins-openai/}{Now That ChatGPT Is Plugged In, Things Could Get Weird} (WIRED) \\[5pt]
-
-
-
-2022 & \href{https://www.wired.com/story/twitter-ethical-ai-team/}{Elon Musk Has Fired Twitter's `Ethical AI' Team} (WIRED) \\[5pt]
-
-~ & \href{https://www.analyticsinsight.net/musk-wanted-transparency-in-twitter-yet-fired-the-team-behind-it/}{Musk wanted transparency in Twitter, yet fired the team behind it}     (Analytics Insight)             \\[5pt]
-
-~ & \href{https://futurism.com/elon-musk-twitter-ethical-ai}{After Saying He Wanted an Open Algorithm, Elon Musk Just Fired the Twitter Team Responsible for Doing Just That} (Futurism) \\[5pt]
-
-2021 & \href{https://news.yahoo.com/google-ai-chief-jeff-dean-111453977.html}{Google AI chief Jeff Dean sparks cries of hypocrisy as he urges marginalized groups to work with its researchers: 'After what you did to Timnit?'}    (Yahoo News)        \\[15pt]
-
-~ & \href{https://www.offscreenmag.com/issues/24}{Individual Profile} (Offscreen Magazine)                  \\[5pt]
-
-~ & \href{https://venturebeat.com/ai/center-for-applied-data-ethics-suggests-treating-ai-like-a-bureaucracy/}{Center for Applied Data Ethics suggests treating AI like a bureaucracy}   (Venture Beat)                  \\[5pt]
-
-~ & \href{https://thenewstack.io/data-ethics-researcher-cautions-against-algorithmic-reordering-of-society/}{Data Ethics Researcher Cautions Against Algorithmic Reordering of Society}    (The Newstack)              \\[5pt]
-
-~ & \href{https://tribune.com.pk/story/2288170/you-can-poison-the-data-that-big-tech-uses-to-monitor-you}{You can poison the data that Big Tech uses to monitor you}          (Tribune)        \\[5pt]
-
-2020 & \href{https://theswaddle.com/open-letters-by-tech-industry-google-employees-criticize-googles-lack-of-transparency-in-ai-research/}{Open Letters by Tech Industry, Google Employees Criticize Google's Lack of Transparency in AI Research}   (The Swaddle)               \\[5pt]
-
-~ & \href{https://whyy.org/segments/is-your-boss-spying-on-you-while-you-work-remotely/}{Is your boss spying on you while you work remotely?}        (WHYY Podcast)          \\[5pt]
-
-
-~ & \href{https://www.theguardian.com/technology/2020/dec/07/timnit-gebru-google-firing-resignation-ai-research}{Google workers reject company's account of AI researcher's exit as anger grows}        (The Guardian)          \\[5pt]
-
-
-~ & \href{https://www.wired.com/story/dark-side-big-tech-funding-ai-research/}{The Dark Side of Big Tech's Funding for AI Research}        (WIRED)          \\[5pt]
-
-
+2021 & \enquote{\href{https://news.yahoo.com/google-ai-chief-jeff-dean-111453977.html}{Google AI chief Jeff Dean sparks cries of hypocrisy as he urges marginalized groups to work with its researchers: \enquote{After what you did to Timnit?}}}    \hfill \emph{Yahoo News}        \\
+~ & \enquote{\href{https://www.offscreenmag.com/issues/24}{Interview with Ali Alkhatib}} \hfill \emph{Offscreen Magazine}                  \\
+~ & \enquote{\href{https://venturebeat.com/ai/center-for-applied-data-ethics-suggests-treating-ai-like-a-bureaucracy/}{Center for Applied Data Ethics suggests treating AI like a bureaucracy}}   \hfill \emph{Venture Beat}                  \\
+~ & \enquote{\href{https://thenewstack.io/data-ethics-researcher-cautions-against-algorithmic-reordering-of-society/}{Data Ethics Researcher Cautions Against Algorithmic Reordering of Society}}    \hfill \emph{The New Stack}              \\
+~ & \enquote{\href{https://tribune.com.pk/story/2288170/you-can-poison-the-data-that-big-tech-uses-to-monitor-you}{You can poison the data that Big Tech uses to monitor you}}          \hfill \emph{Tribune}        \\
+2020 & \enquote{\href{https://theswaddle.com/open-letters-by-tech-industry-google-employees-criticize-googles-lack-of-transparency-in-ai-research/}{Open Letters by Tech Industry, Google Employees Criticize Google's Lack of Transparency in AI Research}}   \hfill \emph{The Swaddle}               \\
+~ & \enquote{\href{https://whyy.org/segments/is-your-boss-spying-on-you-while-you-work-remotely/}{Is your boss spying on you while you work remotely?}}        \hfill \emph{WHYY Podcast}          \\
+~ & \enquote{\href{https://www.theguardian.com/technology/2020/dec/07/timnit-gebru-google-firing-resignation-ai-research}{Google workers reject company's account of AI researcher's exit as anger grows}}        \hfill \emph{The Guardian}          \\
+~ & \enquote{\href{https://www.wired.com/story/dark-side-big-tech-funding-ai-research/}{The Dark Side of Big Tech's Funding for AI Research}}        \hfill \emph{WIRED}          \\
   \end{longtable}
+
 
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   \section*{Service}
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-  \begin{longtable}[l]{L!{ \VRule\ } R}
-    2021 & Reviewed for CSCW \hfill \footnotesize{\itshape Virtual}\\[5pt]
-    2020 & Reviewed for CHI \hfill \footnotesize{\itshape Virtual}\\[5pt]
-    2019 & Reviewed for CSCW \hfill \footnotesize{\itshape Austin, Texas, USA}\\[5pt]
-    2018 & Reviewed for CHI \hfill \footnotesize{\itshape Glasgow, Scotland, UK}\\[5pt]
-    2017 & Reviewed for CSCW \hfill \footnotesize{\itshape New York, New York, USA}\\[5pt]
-    2017 & Reviewed for CHI \hfill \footnotesize{\itshape Montreal, Canada}\\[5pt]
-    2017 & Reviewed for DIS \hfill \footnotesize{\itshape Hong Kong}\\[5pt]
-    2016 & Lunch@CHI co--chair --- CHI 2016 \hfill \footnotesize{\itshape San Jose, CA, USA}\\[5pt]
-    2015 & Student Volunteer --- CHI 2016 Program Committee Meeting \hfill \footnotesize{\itshape San Jose, CA, USA}
+    \begin{longtable}[l]{p{0.75in}!{ \VRule\ } p{3.5in} R{1.7in}}
+    2026 & Area Chair for FAccT  & \footnotesize{\itshape Porto, Portugal}\\[5pt]
+    2021 & Program Committee for FAccT  & \footnotesize{\itshape Virtual}\\[5pt]
+    2021 & Reviewed for CSCW  & \footnotesize{\itshape Virtual}\\[5pt]
+    2020 & Reviewed for CHI  & \footnotesize{\itshape Virtual}\\[5pt]
+    2019 & Reviewed for CSCW  & \footnotesize{\itshape Austin, Texas, USA}\\[5pt]
+    2018 & Reviewed for CHI  & \footnotesize{\itshape Glasgow, Scotland, UK}\\[5pt]
+    2017 & Reviewed for CSCW  & \footnotesize{\itshape New York, New York, USA}\\[5pt]
+    2017 & Reviewed for CHI  & \footnotesize{\itshape Montreal, Canada}\\[5pt]
+    2017 & Reviewed for DIS  & \footnotesize{\itshape Hong Kong}\\[5pt]
+    2016 & Lunch@CHI co-chair for CHI  & \footnotesize{\itshape San Jose, CA, USA}\\[5pt]
+    2015 & Student Volunteer for CHI  & \footnotesize{\itshape San Jose, CA, USA}
   \end{longtable}
 
 
