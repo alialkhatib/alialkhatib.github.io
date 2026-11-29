@@ -10,19 +10,19 @@ layout: default
 
 <div class="col" markdown="1">
 
-I write and work around issues of power and technology. You can see some of my work on the [research][] page, or see what I'm thinking about more currently on my [blog][].
+I write and work, very generally, around issues of power and technology. You can see some of my work on the [research][] page, or see what I'm thinking about more currently on my [blog][].
 
-I'm currently a [Harrington graduate fellow][harrington] at [the iSchool at the University of Texas at Austin][ischool], advised by [David Gray Widder][dw].
+I'm a [Harrington graduate fellow][harrington] at [the iSchool at the University of Texas at Austin][ischool], advised by [David Gray Widder][dw].
 
 <!-- I was interim Director for the Center for Applied Data Ethics at the University of San Francisco. Before that, I spent some time at Stanford studying Computer Science. -->
 
 I earned a BA in Anthropology & a BS in Informatics,
-specializing in human-computer interaction,
-both from UC Irvine in 2014.
-After that, I spent some time at Stanford CS in the HCI group,
-where I worked with Michael Bernstein.
-Later, I served as interim Director for the Center for Applied Data Ethics at
-the University of San Francisco.
+specializing in Human-Computer Interaction,
+both from **The University of California, Irvine** in 2014.<br>
+After that, I spent some time at **Stanford University** studying Computer Science in the HCI group,
+where I worked with Michael Bernstein.<br>
+Later, I was interim Director for the Center for Applied Data Ethics at
+**The University of San Francisco**.
 
 <a rel="me" href="https://masto.al2.in/@ali"></a>
 
@@ -87,5 +87,5 @@ the University of San Francisco.
   "UT Austin"
 [dw]: https://davidwidder.me/
   "David Gray Widder homepage"
-[harrington]: https://harrington.utexas.edu/
-  "Harrington Fellowship Program"
+[harrington]: https://harrington.utexas.edu/graduate-fellows-program/current-fellows#ali-alkhatib-%E2%80%93-information-studies
+  "Harrington Fellows"
