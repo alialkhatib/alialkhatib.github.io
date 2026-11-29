@@ -1,7 +1,9 @@
 ---
-layout: shorty
+layout: longy
 title: "Contact"
 ---
+
+If you need a short bio or info about me, you can probably find some of that information on my [bio][] page.
 
 Here are some links you can use to reach me.
 
@@ -68,3 +70,5 @@ window.onload=function(){
   "@ali.01"
 [yt]: https://www.youtube.com/@ali_alkhatib
   "@ali_alkhatib"
+[bio]: /bio
+  "Bio page"
