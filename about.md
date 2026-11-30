@@ -367,19 +367,19 @@ Examining Crowd Work and Gig Work Through The Historical Lens of Piecework
   </div>
   <div class="row h-100">
   <div class="col">
-      <a href="https://dl.acm.org/doi/10.1145/3025453.3025974" class="h-100 btn btn-dark w-100">DOI</a>
+      <a href="https://dl.acm.org/doi/10.1145/3025453.3025974" class="h-100  align-items-center d-flex justify-content-center btn btn-dark w-100">DOI</a>
     </div>
     <div class="col">
-      <a href="/papers/chi/piecework/pn4226.pdf" class="h-100 btn btn-primary w-100">paper (pdf)</a>
+      <a href="/papers/chi/piecework/pn4226.pdf" class="h-100  align-items-center d-flex justify-content-center btn btn-primary w-100">paper (pdf)</a>
     </div>
     <div class="col">
-      <a href="/papers/chi/piecework/pn4226.html" class="h-100 btn btn-primary w-100">paper (html)</a>
+      <a href="/papers/chi/piecework/pn4226.html" class="h-100  align-items-center d-flex justify-content-center btn btn-primary w-100">paper (html)</a>
     </div>
     <div class="col">
-      <a href="/papers/chi/piecework/presentation/presentation.pdf" class="h-100 btn btn-success w-100">presentation (pdf)</a>
+      <a href="/papers/chi/piecework/presentation/presentation.pdf" class="h-100  align-items-center d-flex justify-content-center btn btn-success w-100">presentation (pdf)</a>
     </div>
     <div class="col">
-    <button class="h-100 btn btn-secondary w-100 citations" data-clipboard-target="#piecework">
+    <button class="h-100  align-items-center d-flex justify-content-center btn btn-secondary w-100 citations" data-clipboard-target="#piecework">
       copy bibtex
     </button>
     </div>
