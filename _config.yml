@@ -30,6 +30,9 @@ permalink: /blog/:title
 
 
 navigation:
+    - title: home
+      link: /
+      name: home
     - title: about
       link: /about
       name: About me
