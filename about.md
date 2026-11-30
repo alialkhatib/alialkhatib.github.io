@@ -108,16 +108,16 @@ The promise AI's proponents have made for decades is one in which our needs are 
   </div>
   <div class="row">
   <div class="col">
-      <a href="https://dl.acm.org/doi/10.1145/3411764.3445740" class="btn btn-dark w-100">DOI</a>
+      <a href="https://dl.acm.org/doi/10.1145/3411764.3445740" class="btn h-100  align-items-center d-flex justify-content-center btn-dark w-100">DOI</a>
     </div>
     <div class="col">
-      <a href="/papers/chi/utopia/utopia.pdf" class="btn btn-primary w-100">paper (pdf)</a>
+      <a href="/papers/chi/utopia/utopia.pdf" class="btn h-100  align-items-center d-flex justify-content-center btn-primary w-100">paper (pdf)</a>
     </div>
     <div class="col">
-      <a href="https://www.youtube.com/watch?v=ClGIosevT0Y" class="btn btn-danger w-100">presentation (video)</a>
+      <a href="https://www.youtube.com/watch?v=ClGIosevT0Y" class="btn h-100  align-items-center d-flex justify-content-center btn-danger w-100">presentation (video)</a>
     </div>
 <div class="col">
-<button class="btn btn-secondary w-100 citations" data-clipboard-target="#utopia-bibtex">
+<button class="btn btn-secondary h-100 w-100 citations" data-clipboard-target="#utopia-bibtex">
   copy bibtex
 </button>
 </div>
@@ -172,16 +172,16 @@ Recently, Apple and Google discussed developing and distributing a digital conta
   </div>
   <div class="row">
     <div class="col">
-      <a href="https://dl.acm.org/doi/10.1145/3404205" class="btn btn-dark w-100">DOI</a>
+      <a href="https://dl.acm.org/doi/10.1145/3404205" class="btn h-100  align-items-center d-flex justify-content-center btn-dark w-100">DOI</a>
     </div>
     <div class="col">
-      <a href="/content/dct.pdf" class="btn btn-primary w-100">paper (pdf)</a>
+      <a href="/content/dct.pdf" class="btn h-100  align-items-center d-flex justify-content-center btn-primary w-100">paper (pdf)</a>
     </div>
     <div class="col">
-      <a href="https://ali-alkhatib.com/blog/digital-contact-tracing" class="btn btn-info w-100">blog post</a>
+      <a href="https://ali-alkhatib.com/blog/digital-contact-tracing" class="btn h-100  align-items-center d-flex justify-content-center btn-info w-100">blog post</a>
     </div>
 <div class="col">
-<button class="btn btn-secondary w-100 citations" data-clipboard-target="#dct">
+<button class="btn btn-secondary h-100 w-100 citations" data-clipboard-target="#dct">
   copy bibtex
 </button>
 </div>
@@ -235,16 +235,16 @@ Street-Level Algorithms: A Theory At The Gaps Between Policy and Decisions</span
   </div>
   <div class="row">
       <div class="col">
-      <a href="https://dl.acm.org/doi/10.1145/3290605.3300760" class="btn btn-dark w-100">DOI</a>
+      <a href="https://dl.acm.org/doi/10.1145/3290605.3300760" class="btn h-100  align-items-center d-flex justify-content-center btn-dark w-100">DOI</a>
     </div>
     <div class="col">
-      <a href="/papers/chi/street-level_algorithms/street-level_algorithms.pdf" class="btn btn-primary w-100">paper (pdf)</a>
+      <a href="/papers/chi/street-level_algorithms/street-level_algorithms.pdf" class="btn h-100  align-items-center d-flex justify-content-center btn-primary w-100">paper (pdf)</a>
     </div>
     <div class="col">
-      <a href="/papers/chi/street-level_algorithms/presentation/presentation.pdf" class="btn btn-success w-100">presentation (pdf)</a>
+      <a href="/papers/chi/street-level_algorithms/presentation/presentation.pdf" class="btn h-100  align-items-center d-flex justify-content-center btn-success w-100">presentation (pdf)</a>
     </div>
 <div class="col">
-<button class="btn btn-secondary w-100 citations" data-clipboard-target="#streetlevelalgos">
+<button class="btn btn-secondary h-100 w-100 citations" data-clipboard-target="#streetlevelalgos">
   copy bibtex
 </button>
 </div>
@@ -302,16 +302,16 @@ Laying Groundwork For a Worker-Centric Peer Economy
   </div>
   <div class="row">
    <div class="col">
-      <a href="https://arxiv.org/abs/1807.08189" class="btn btn-dark w-100">DOI</a>
+      <a href="https://arxiv.org/abs/1807.08189" class="btn h-100  align-items-center d-flex justify-content-center btn-dark w-100">DOI</a>
     </div>
     <div class="col">
-      <a href="//arxiv.org/pdf/1807.08189" class="btn btn-primary w-100">paper (pdf)</a>
+      <a href="//arxiv.org/pdf/1807.08189" class="btn h-100  align-items-center d-flex justify-content-center btn-primary w-100">paper (pdf)</a>
     </div>
     <!-- <div class="col">
-      <a href="#" class="btn btn-success w-100">presentation (pdf)</a>
+      <a href="#" class="btn h-100  align-items-center d-flex justify-content-center btn-success w-100">presentation (pdf)</a>
     </div> -->
 <div class="col">
-<button class="btn btn-secondary w-100 citations" data-clipboard-target="#groundwork">
+<button class="btn btn-secondary h-100 w-100 citations" data-clipboard-target="#groundwork">
   copy bibtex
 </button>
 </div>
@@ -365,24 +365,24 @@ Examining Crowd Work and Gig Work Through The Historical Lens of Piecework
       </p>
     </div>
   </div>
-  <div class="row">
+  <div class="row h-100">
   <div class="col">
-      <a href="https://dl.acm.org/doi/10.1145/3025453.3025974" class="btn btn-dark w-100">DOI</a>
+      <a href="https://dl.acm.org/doi/10.1145/3025453.3025974" class="h-100 btn btn-dark w-100">DOI</a>
     </div>
     <div class="col">
-      <a href="/papers/chi/piecework/pn4226.pdf" class="btn btn-primary w-100">paper (pdf)</a>
+      <a href="/papers/chi/piecework/pn4226.pdf" class="h-100 btn btn-primary w-100">paper (pdf)</a>
     </div>
     <div class="col">
-      <a href="/papers/chi/piecework/pn4226.html" class="btn btn-primary w-100">paper (html)</a>
+      <a href="/papers/chi/piecework/pn4226.html" class="h-100 btn btn-primary w-100">paper (html)</a>
     </div>
     <div class="col">
-      <a href="/papers/chi/piecework/presentation/presentation.pdf" class="btn btn-success w-100">presentation (pdf)</a>
+      <a href="/papers/chi/piecework/presentation/presentation.pdf" class="h-100 btn btn-success w-100">presentation (pdf)</a>
     </div>
-<div class="col">
-<button class="btn btn-secondary w-100 citations" data-clipboard-target="#piecework">
-  copy bibtex
-</button>
-</div>
+    <div class="col">
+    <button class="h-100 btn btn-secondary w-100 citations" data-clipboard-target="#piecework">
+      copy bibtex
+    </button>
+    </div>
   </div>
 <div class="row">
 <div class="col">
@@ -435,16 +435,16 @@ By lowering the costs of communication, the web promises to enable distributed c
   </div>
   <div class="row">
   <div class="col">
-      <a href="https://dl.acm.org/doi/10.1145/2702123.2702508" class="btn btn-dark w-100">DOI</a>
+      <a href="https://dl.acm.org/doi/10.1145/2702123.2702508" class="btn align-text-center h-100  align-items-center d-flex justify-content-center btn-dark w-100">DOI</a>
     </div>
     <div class="col">
-      <a href="/media/papers/p1621.pdf" class="btn btn-primary d-block">paper (pdf)</a>
+      <a href="/media/papers/p1621.pdf" class="btn align-text-center h-100  align-items-center d-flex justify-content-center btn-primary d-block">paper (pdf)</a>
     </div>
     <div class="col">
-      <a href="http://www.wearedynamo.org" target="_blank" class="btn btn-info w-100">website</a>
+      <a href="http://www.wearedynamo.org" target="_blank" class="btn align-text-center h-100  align-items-center d-flex justify-content-center btn-info w-100">website</a>
     </div>
 <div class="col">
-<button class="btn btn-secondary w-100 citations" data-clipboard-target="#dynamo">
+<button class="btn btn-secondary h-100 w-100 citations" data-clipboard-target="#dynamo">
   copy bibtex
 </button>
 </div>
@@ -498,16 +498,16 @@ The term "Quantified Self" refers to people who track, measure, and analyze qual
   </div>
   <div class="row">
     <div class="col">
-      <a href="/media/papers/quantified_self.pdf" class="btn btn-primary d-block">thesis (pdf)</a>
+      <a href="/media/papers/quantified_self.pdf" class="btn h-100  align-items-center d-flex justify-content-center btn-primary d-block">thesis (pdf)</a>
     </div>
     <div class="col">
-      <a href="/media/presentations/QS.ppt" class="btn btn-success d-block">presentation (ppt)</a>
+      <a href="/media/presentations/QS.ppt" class="btn h-100  align-items-center d-flex justify-content-center btn-success d-block">presentation (ppt)</a>
     </div>
     <div class="col">
-      <a href="/media/presentations/QS.pdf" class="btn btn-success d-block">presentation (pdf)</a>
+      <a href="/media/presentations/QS.pdf" class="btn h-100  align-items-center d-flex justify-content-center btn-success d-block">presentation (pdf)</a>
     </div>
 <div class="col">
-<button class="btn btn-secondary w-100 citations" data-clipboard-target="#quantifiedself">
+<button class="btn btn-secondary h-100 w-100 citations" data-clipboard-target="#quantifiedself">
   copy bibtex
 </button>
 </div>
