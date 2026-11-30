@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.3.22)  29 NOV 2026 02:06
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.3.22)  29 NOV 2026 21:31
  system commands enabled.
 **ali_alkhatib_cv.tex
 (./ali_alkhatib_cv.tex
@@ -1258,20 +1258,21 @@ Overfull \hbox (4.91241pt too wide) in alignment at lines 219--228
  []
 
 ignored: Infinite glue shrinkage found in box being split [2]
-Overfull \hbox (4.91241pt too wide) in alignment at lines 233--262
+Overfull \hbox (4.91241pt too wide) in alignment at lines 233--263
 [][] 
  []
 
 LaTeX Font Info:    Font shape `TU/SourceSerif4(0)/m/n' will be
-(Font)              scaled to size 8.0pt on input line 270.
+(Font)              scaled to size 8.0pt on input line 271.
 LaTeX Font Info:    Font shape `TU/SourceSerif4(0)/m/it' will be
-(Font)              scaled to size 8.0pt on input line 270.
+(Font)              scaled to size 8.0pt on input line 271.
 
-Overfull \hbox (6.07124pt too wide) in alignment at lines 269--281
+Overfull \hbox (6.07124pt too wide) in alignment at lines 270--282
 [][][] 
  []
 
-[3] (./texfiles/ali_alkhatib_cv.aux)
+ignored: Infinite glue shrinkage found in box being split [3] [4] (./texfiles/a
+li_alkhatib_cv.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -1284,12 +1285,12 @@ Package logreq Info: Writing requests to 'ali_alkhatib_cv.run.xml'.
 )
 
 Here is how much of LuaTeX's memory you used:
- 22092 strings out of 476076
+ 22093 strings out of 476076
  100000,1648299 words of node,token memory allocated
  756 words of node memory still in use:
    3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 12 attribute, 102 glue_spe
 c, 12 attribute_list, 1 write, 8 pdf_action nodes
-   avail lists: 2:1424,3:654,4:230,5:1670,6:183,7:8950,8:45,9:1365,10:13,11:515
+   avail lists: 2:1463,3:662,4:236,5:1678,6:185,7:8988,8:45,9:1365,10:13,11:517
  44195 multiletter control sequences out of 65536+600000
  59 fonts using 8449543 bytes
  88i,13n,109p,1885b,1173s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1298,10 +1299,10 @@ c, 12 attribute_list, 1 write, 8 pdf_action nodes
 if/SourceSerif4-RegularIt.otf></usr/local/texlive/2026/texmf-dist/fonts/opentype
 /public/lm/lmmono10-regular.otf></usr/local/texlive/2026/texmf-dist/fonts/openty
 pe/adobe/sourceserif/SourceSerif4-Bold.otf>
-Output written on ali_alkhatib_cv.pdf (3 pages, 44640 bytes).
+Output written on ali_alkhatib_cv.pdf (4 pages, 45310 bytes).
 
-PDF statistics: 104 PDF objects out of 1000 (max. 8388607)
- 86 compressed objects within 1 object stream
- 10 named destinations out of 1000 (max. 1048576)
+PDF statistics: 109 PDF objects out of 1000 (max. 8388607)
+ 90 compressed objects within 1 object stream
+ 11 named destinations out of 1000 (max. 1048576)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 

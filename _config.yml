@@ -7,6 +7,7 @@ mastodon: '@ali@masto.al2.in'
 email: 'hi@al2.in'
 fb: 'Ali.Alkhatib'
 meeting: "https://calendly.com/alialkhatib/watercooler"
+cvurl: "/content/texfiles/ali_alkhatib_cv.pdf"
 
 markdown: kramdown
 markdown_ext:  markdown,mkdown,mkdn,mkd,md
@@ -27,10 +28,11 @@ exclude:
 
 permalink: /blog/:title
 
+
 navigation:
-    - title: research
-      link: /research
-      name: published research
+    - title: about
+      link: /about
+      name: About me
     - title: blog
       link: /blog
       name: blog posts
