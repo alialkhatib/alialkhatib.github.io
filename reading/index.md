@@ -4,7 +4,7 @@ layout: longy
 image: /reading/reading_group_image.png
 ---
 
-I run a couple of reading groups, and in the interest of keeping them disambiguated, here's a quick summary of each reading group. You're welcome to join one or both if you'd like.
+I run a couple of reading groups, and in the interest of keeping them clear, here's a quick summary of each reading group. You're welcome to join one or both if you'd like.
 
 ## Thought Soup
 In January 2025, I started a reading group to read through books from the [Workshops4Gaza][] section of the [Open Books store][Open Books]. Buying books from the Open Books store raises money for Palestinians through [The Sameer Project][], which has been a critical instrument in keeping Palestinians alive by sourcing and delivering basic human needs to Palestinians in Gaza.

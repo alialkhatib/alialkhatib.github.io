@@ -1,7 +1,7 @@
 [
   {
     "cover": "https://open-books-a-poem-emporium.myshopify.com/cdn/shop/files/81mbT1xgrlL._AC_UF1000_1000_QL80_1024x1024@2x.jpg?v=1760930488",
-    "title": "The AI Con: How to Fight Big Tech’s Hype and Create the Future We Want",
+    "title": "The AI Con: How to Fight Big Tech's Hype and Create the Future We Want",
     "author": "Emily M. Bender & Alex Hanna",
     "finished": true,
 
@@ -19,7 +19,7 @@
 {
     "cover": "https://images.squarespace-cdn.com/content/v1/53f742fee4b017241942bdbe/1713984601030-YUER4FRYD9ZW7WYQXTOV/9781945335174_FC.jpg?format=1500w",
     "title": "Why We Fear AI: On the Interpretation of Nightmares",
-    "author": "Hagen Blix & Ingeborb Glimmer",
+    "author": "Hagen Blix & Ingeborg Glimmer",
     "finished": true,
     "url": "https://bookshop.org/p/books/why-we-fear-ai-on-the-interpretation-of-nightmares-hagen-blix/2451e86880671618?ean=9781945335174&listref=ai-skeptics-books&aid=124793&bkshp-astro=t"
   },
@@ -60,9 +60,16 @@
     "cover": "https://images-us.bookshop.org/ingram/9798217048526.jpg",
     "title": "Hyperscale: The Ambition and Excess of Big Tech's Data Empires",
     "author": "Paris Marx",
-    "finished": false,
+    "finished": true,
     "url": "https://bookshop.org/p/books/hyperscale-the-ambition-and-excess-of-big-tech-s-data-empires-paris-marx/bef8c026f7d016e2?ean=9798217048526&listref=ai-skeptics-books&aid=124793&bkshp-astro=t"
   },
 
+{
+    "cover": "https://images-us.bookshop.org/ingram/9781568588926.jpg?v=fd6d7cd8315d0f7b6e2d35718371aba8&width=600",
+    "title": "In the Shadow of the Ivory Tower: How Universities Are Plundering Our Cities",
+    "author": "Davarian L Baldwin",
+    "finished": false,
+    "url": "https://bookshop.org/p/books/in-the-shadow-of-the-ivory-tower-how-universities-are-plundering-our-cities-davarian-l-baldwin/100a7d4a9da26823?ean=9781568588926&listref=ai-skeptics-books&aid=124793"
+  },
 
 ]
